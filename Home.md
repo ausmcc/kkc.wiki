@@ -36,11 +36,14 @@ The script installs and configures everything related to the msternode on your *
 
 **Windows** computer with a **ssh client** installed ( **[www.putty.org](http://www.putty.org)** is recommended )
 
-##Creating the VPS
+## Creating the VPS
 Choose a Ubuntu 16.04 VPS from a provider like Digital Ocean or Vultr
-a.	Vultr -  		https://goo.gl/MGm3vD
-b.	Digital Ocean		https://goo.gl/Zho7Ts
+
+- **Vultr**             https://goo.gl/MGm3vD
+- **Digital Ocean**	https://goo.gl/Zho7Ts
+
 **Vultr Example:**
+
 ![](https://image.ibb.co/fo2RBx/Vultr.gif)
 
 ### Setting up the collateral address
@@ -52,8 +55,10 @@ Go to the **``Receive``** tab on the left and click on **``New Address``** butto
 **Step 2 - Send 10,000 KKC Coins** 
 Go to the **``Send``** tab on the left and copy paste the address created earlier in the **``Pay to``** input ( the label will be automatically set to the name you gave it in **Step 1**), type in the **``Amount``** input exactly ``10000.00000000``. 
 Now double check all the inputs and click on the **``Send``** button in order to send the **10,000** coins to your masternodes collateral address.
+
 **See Video Guide- Send 10,000 KKC Coins** 
-![](https://image.ibb.co/nwNtrx/ezgif_com_video_to_gif.gif)
+
+![](https://image.ibb.co/kDKgTc/Send10000_KKC.gif)
 
 ### Setting up the VPS
 Log intro your **VPS** using **[www.putty.org](http://www.putty.org)** or any other **ssh client** you have as **root** and type the following commands:
@@ -74,11 +79,19 @@ The output will look like this:
 
 ````
 Masternode 1
-IP: 123.123.123.123:PORT
-Private Key: Dy6PuTS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZrhrar
-Daemon: koalakashd1
-Core Folder: .koalakash1
+IP:             123.123.123.123:<PORT>
+Private Key:    Dy6PuTS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZrhrar
+Daemon:         koalakashd1
+Core Folder:    .koalakash1
 ````
+````
+Masternode 2
+IP:             123.123.123.123:<PORT>
+Private Key:    Dy6WuTS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZrhrar
+Daemon:         koalakashd2
+Core Folder:    .koalakash2
+````
+**MAKE SURE YOU NOTE THESE DOWN AND KEEP THEM SAFE**
 
 ### Configure and start Masternode
 Let's first check if our transaction has at least 10 confirmations. You can do this by going to the **``Transactions Tab``** and just hover over the left icon of the transaction. If it has 10 confirmations you can continue, if not just wait a little longer for it to have at least 10.
