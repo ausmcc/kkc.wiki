@@ -1,3 +1,5 @@
+
+
 # Windows Cold Wallet and Linux VPS MN GUIDE
 This guide will help you setup your **KKC Masternode** using the provided install script.
 
