@@ -1,4 +1,4 @@
-![](https://ibb.co/cn4HJc)
+![](https://image.ibb.co/dpozWx/Copy_of_kkc_goldbg_full_215x1480.jpg)
 
 # Windows Cold Wallet and Linux VPS MN GUIDE
 This guide will help you setup your **KKC Masternode** using the provided install script.
