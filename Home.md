@@ -50,7 +50,7 @@ Choose a Ubuntu 16.04 VPS from a provider like Digital Ocean or Vultr
 We are going to start with the **collateral address** setup so we can get all the confirmations needed to start the masternode, till we finish the rest of the setup.
 
 **Step 1 - Create new receiving address** 
-Go to the **``Receive``** tab on the left and click on **``New Address``** button. In here give it a name, we will call it ``masternode1`` and click the **``Ok``** button.
+Go to the **``Receive``** tab on the left and click on **``New Address``** button. In here give it a name, we will call it ``KKC-MN01`` (_but you can call it what ever you want_) and click the **``Ok``** button.
 
 **Step 2 - Send 10,000 KKC Coins** 
 Go to the **``Send``** tab on the left and copy paste the address created earlier in the **``Pay to``** input ( the label will be automatically set to the name you gave it in **Step 1**), type in the **``Amount``** input exactly ``10000.00000000``. 
@@ -65,7 +65,7 @@ Log intro your **VPS** using **[www.putty.org](http://www.putty.org)** or any ot
 
 ````
 cd
-wget "link-to/kkc-install-script.sh"
+wget "https://raw.githubusercontent.com/ausmcc/kkc/master/Masternode%20Auto%20Script/kkc-install-script.sh"
 source kkc-install-script.sh
 ````
 
@@ -87,9 +87,16 @@ Core Folder:    .koalakash1
 ````
 Masternode 2
 IP:             123.123.123.123:<PORT>
-Private Key:    Dy6WuTS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZrhrar
+Private Key:    DzY56TS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZhhkd
 Daemon:         koalakashd2
 Core Folder:    .koalakash2
+````
+````
+Masternode XX
+IP:             123.123.123.123:<PORT>
+Private Key:    DzY56TS2zAw9HgmVWWLWuEDVAAG7Y9mvZEuRnmr9uVL4hZhhkd
+Daemon:         koalakashdXX
+Core Folder:    .koalakashXX
 ````
 **MAKE SURE YOU NOTE THESE DOWN AND KEEP THEM SAFE**
 
@@ -98,6 +105,8 @@ Let's first check if our transaction has at least 10 confirmations. You can do t
 
 **Step 1 - Get the tx and index**
 In the wallets top menu, go to **``Help``** and select **``Debug window``**. Type in there ``masternode outputs`` and you will receive something in the following format:
+
+![](https://image.ibb.co/kYuC1x/image.png)
 
 ````
 {
@@ -125,6 +134,8 @@ Click on the **``Create...``** button and fill the fields:
 - **Output Index** - The **``index``** value you got earlier from **Debug console** by running **``masternode outputs``** command. Do not include the quotes, just the numeric value. 
 - **Reward Address** - leave empty
 - **Reward %** - leave empty
+
+![](https://image.ibb.co/jPtcZH/Create_Masternode.gif)
 
 Now click the **``Ok``** button. If the masternode does not appear in the list after clicking the **``Ok``** button, just click on the **``Update button``** and it will appear.
 
