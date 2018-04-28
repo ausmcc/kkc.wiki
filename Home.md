@@ -36,6 +36,13 @@ The script installs and configures everything related to the msternode on your *
 
 **Windows** computer with a **ssh client** installed ( **[www.putty.org](http://www.putty.org)** is recommended )
 
+##Creating the VPS
+Choose a Ubuntu 16.04 VPS from a provider like Digital Ocean or Vultr
+a.	Vultr -  		https://goo.gl/MGm3vD
+b.	Digital Ocean		https://goo.gl/Zho7Ts
+**Vultr Example:**
+![](https://image.ibb.co/fo2RBx/Vultr.gif)
+
 ### Setting up the collateral address
 We are going to start with the **collateral address** setup so we can get all the confirmations needed to start the masternode, till we finish the rest of the setup.
 
