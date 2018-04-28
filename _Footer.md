@@ -1,0 +1,1 @@
+![](https://image.ibb.co/c0T88c/kkc_bitcointalk2_800x200.jpg)
