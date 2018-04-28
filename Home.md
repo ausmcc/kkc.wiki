@@ -45,6 +45,8 @@ Go to the **``Receive``** tab on the left and click on **``New Address``** butto
 **Step 2 - Send 10,000 KKC Coins** 
 Go to the **``Send``** tab on the left and copy paste the address created earlier in the **``Pay to``** input ( the label will be automatically set to the name you gave it in **Step 1**), type in the **``Amount``** input exactly ``10000.00000000``. 
 Now double check all the inputs and click on the **``Send``** button in order to send the **10,000** coins to your masternodes collateral address.
+**See Video Guide- Send 10,000 KKC Coins** 
+![](https://image.ibb.co/nwNtrx/ezgif_com_video_to_gif.gif)
 
 ### Setting up the VPS
 Log intro your **VPS** using **[www.putty.org](http://www.putty.org)** or any other **ssh client** you have as **root** and type the following commands:
