@@ -102,6 +102,7 @@ Core Folder:    .koalakashXX
 ````
 **MAKE SURE YOU NOTE THESE DOWN AND KEEP THEM SAFE**
 
+**This video shows 6MN created and sets up 1MN in the wallet**
 ![](https://image.ibb.co/mSyF6x/6MNSetup.gif)
 
 ### Configure and start Masternode
