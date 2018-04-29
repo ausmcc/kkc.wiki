@@ -69,6 +69,8 @@ wget "https://raw.githubusercontent.com/ausmcc/kkc/master/Masternode%20Auto%20Sc
 source kkc-install-script.sh
 ````
 
+![](https://image.ibb.co/d2AEYc/Create6_MNExample.gif)
+
 The script allows you to install multiple masternodes on a single VPS, you just have to choose how many do you want to setup.
 
 When the script starts it will ask you how many masternodes do you want to install and it will also ask you if you want to add **SWAP**. Add **SWAP** if you only have 1GB of ram on your **Linux VPS**.
@@ -100,7 +102,7 @@ Core Folder:    .koalakashXX
 ````
 **MAKE SURE YOU NOTE THESE DOWN AND KEEP THEM SAFE**
 
-
+![](https://image.ibb.co/mSyF6x/6MNSetup.gif)
 
 ### Configure and start Masternode
 Let's first check if our transaction has at least 10 confirmations. You can do this by going to the **``Transactions Tab``** and just hover over the left icon of the transaction. If it has 10 confirmations you can continue, if not just wait a little longer for it to have at least 10.
