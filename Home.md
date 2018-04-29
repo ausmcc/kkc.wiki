@@ -143,3 +143,7 @@ Click on the **``Create...``** button and fill the fields:
 Now click the **``Ok``** button. If the masternode does not appear in the list after clicking the **``Ok``** button, just click on the **``Update button``** and it will appear.
 
 We now have the masternode in the list, make sure your wallet is unlocked ( not just for staking ), select it and click on the **``Start``** button.
+
+This guide was created by @batfinksupersuper - if iy help you please feel free to tip here:
+KKC   KCBqwXCCaosLFNPQUgpeuNjJWyh57ExDdC
+
