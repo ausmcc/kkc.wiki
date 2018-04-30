@@ -145,7 +145,7 @@ Now click the **``Ok``** button. If the masternode does not appear in the list a
 
 We now have the masternode in the list, make sure your wallet is unlocked ( not just for staking ), select it and click on the **``Start``** button.
 
-### This guide was created by @batfinksupersuper
+### This guide was created by @batfinksuperstar
 If it help you please feel free to tip here:
 - **KKC**   KCBqwXCCaosLFNPQUgpeuNjJWyh57ExDdC
 Thank you
