@@ -10,6 +10,7 @@ This guide will help you setup your **KKC Masternode** using the provided instal
   - **[Setting up the collateral address](#setting-up-the-collateral-address)**
   	 **[Setting up the VPS](#setting-up-the-vps)** 	
   - **[Configure and start Masternode](#configure-and-start-masternode)**
+-# [Installing additional Masternodes](#Installing-additional-Masternodes)
 
 ## What does the script do ?
 The script installs and configures everything related to the msternode on your **Linux VPS** saving you time. The following steps are done by the script:
@@ -144,6 +145,11 @@ Click on the **``Create...``** button and fill the fields:
 Now click the **``Ok``** button. If the masternode does not appear in the list after clicking the **``Ok``** button, just click on the **``Update button``** and it will appear.
 
 We now have the masternode in the list, make sure your wallet is unlocked ( not just for staking ), select it and click on the **``Start``** button.
+
+
+# Installing additional Masternodes
+When you generate enough rewards or buy additional KKC you might want to set up a new Masternode! The auto script determines how many existing Masternodes have been set up and prompts you for how many additional ones you would like to set up
+![](https://image.ibb.co/cyLU5d/image.png)
 
 ### This guide was created by @batfinksuperstar
 If it help you please feel free to tip here:
